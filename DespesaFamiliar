@@ -1,0 +1,25 @@
+package br.com.fiap.bean;
+//NOME: RM:
+//NOME: RM:
+//NOME: RM:
+public class DespesaFamiliar {
+
+    public double rendaFamiliar;
+    public int numeroDeMoradores;
+    public double gastoComLuz;
+    public double gastoComAgua;
+    public double gastoComInternet;
+    public double valorMensalidadeDaAcademia;
+
+    public double calcularTotalDeDespesas(){
+        double desconto1, desconto2, desconto3, desconto4, rendaLiquida;
+        desconto1 = rendaFamiliar - gastoComLuz;
+        desconto2 = rendaFamiliar - gastoComAgua;
+        desconto3 = rendaFamiliar - gastoComInternet;
+        desconto4 = valorMensalidadeDaAcademia * numeroDeMoradores;
+        rendaLiquida = rendaFamiliar - (desconto1 + desconto2 + desconto3 + desconto4);
+        return rendaFamiliar;
+    }
+}
+
+
